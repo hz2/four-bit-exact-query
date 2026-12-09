@@ -1,0 +1,11 @@
+{
+  "class": 117,
+  "table": "03dc",
+  "d": 4,
+  "sdp_q_e": 3,
+  "status": "not_found",
+  "field": null,
+  "queries": null,
+  "search": "parity decision trees with one or two input bits",
+  "best_parity_tree_queries": 4
+}

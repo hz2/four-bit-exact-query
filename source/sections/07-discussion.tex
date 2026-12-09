@@ -1,0 +1,50 @@
+\section{What the proof rests on}
+\label{sec:discussion}
+
+Theorem~\ref{thm:main} rests on four published results: the polynomial method
+(Lemma~\ref{lem:poly}, Theorem~\ref{thm:degree}), $\QE(\OR_k) = k$ (Theorem~\ref{thm:or}), the
+characterization of Barnum, Saks and Szegedy (Theorem~\ref{thm:bss}), and Deutsch's algorithm. On
+top of these, it rests on finite exact computations, done twice by programs that share no code.
+Theorem~\ref{thm:yyh} adds~\cite{YeYH24}: their Theorems~5, 6 and~7 with their proofs. Of these,
+we rederived Theorems~5 and~6 by computation from their Theorem~4, so for those two cases the
+dependence reduces to their analytic Theorem~4, with the results it cites, and their Lemma~2. Theorem~7 rests on their Lemmas~5
+and~6, which we read but did not rederive, apart from the finite step of Lemma~6.
+
+Neither checker has been formally verified, and both are written in Python. The certificates
+need only rational arithmetic and exact tests of positive semidefiniteness, on matrices of size at
+most $16$ at four bits and $32$ at five, so they are within reach of a proof assistant. A kernel-checked version would remove
+the remaining dependence on the checkers. The numerical solver never enters the proof. It is used
+only to propose certificates.
+
+At five bits the pipeline closed every class of the sample. A full five-bit table would need it
+on all $616126$ classes. The hybrid bound alone closed most of the sample in milliseconds per
+class, the certificate searches took seconds to a minute per class, and the extended-precision
+solves about $2.5$ minutes each. How many classes need the last step is not known.
+
+\section*{Tools and use of AI}
+
+The certificates were found with the Clarabel solver~\cite{GoulartC24} through
+CVXPY~\cite{DiamondB16}, and for $30$ five-bit classes with SDPA-GMP~\cite{Nakata10}, and checked by the two Python programs described in
+Section~\ref{sec:checkers}. AI assistants were used extensively. Claude (Anthropic), working as a
+coding agent, wrote most of the code, ran the computations, searched and checked the literature,
+and drafted the text. Gemini (Google) refereed a draft independently, and its report and our
+responses are kept with the source. Codex (OpenAI) reviewed the code and the claims; its
+report is kept there too. The author directed the work, reviewed the results and the
+text, and takes full responsibility for the content. No claim rests on an AI system's judgment:
+each one rests on a proof in the paper, on a cited result, or on a certificate that the checkers
+verify in exact arithmetic.
+
+\section*{Data availability}
+
+The ancillary files of this article contain every certificate, the per-class data and both
+checkers. Run from the unpacked \code{anc} directory, the command
+\begin{center}
+\code{python3 checks/query\_certificates.py}
+\end{center}
+rechecks Theorem~\ref{thm:main} and the five-bit sample using only the Python standard library,
+and
+\begin{center}
+\code{python3 -m research.query.verify}
+\end{center}
+runs the first checker, which also needs NumPy. The file \code{anc/README} lists the other
+commands, including the checks of Section~\ref{sec:two-query}.

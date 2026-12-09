@@ -1,0 +1,187 @@
+\section{Certificates}
+\label{sec:certificates}
+
+Each certificate is a small file of integers and rationals. Its soundness rests on a proposition
+proved below and on a finite exact computation. All numbers are rational, and all comparisons are
+exact. Section~\ref{sec:checkers} describes how positive semidefiniteness is decided exactly.
+
+\subsection{Sum-of-squares lower bounds}
+
+Let $v_t(x)$ be the vector $(\chi_S(x))_{|S| \le t}$ of Fourier characters of degree at most $t$.
+The monomials of degree at most $t$ can be used instead: the two vectors differ by an invertible
+matrix $B$, which changes $M(y)$ below to $B M(y) B^{\top}$ and does not affect positive
+semidefiniteness. Call $g\colon\{0,1\}^n \to \R$ a
+\emph{$t$-sum of squares} if $g(x) = \sum_k q_k(x)^2$ on the cube for real polynomials $q_k$ of
+degree at most $t$.
+
+\begin{proposition}
+\label{prop:sos}
+If $f$ has an exact $T$-query algorithm, then $f$ and $1 - f$ are both $T$-sums of squares.
+Consequently, if there is a vector $y \in \Q^{\{0,1\}^n}$ with
+\[
+  \sum_x y(x)\, g(x) < 0 \quad\text{and}\quad M(y) := \sum_x y(x)\, v_T(x) v_T(x)^{\top} \psd
+\]
+for $g = f$ or $g = 1 - f$, then $\QE(f) > T$.
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:poly}, the final state is $\sum_k p_k(x) \ket{k}$ with complex $p_k$ of degree at
+most $T$. The probability of output $1$ is $\sum_{k \in B} |p_k(x)|^2$ for a set $B$ of basis
+states. This equals $\sum_{k \in B} (\mathrm{Re}\, p_k)^2 + (\mathrm{Im}\, p_k)^2$, and it equals
+$f(x)$ when the algorithm is exact. The same holds for $1 - f$ with the complement of $B$. If
+$g = \sum_k q_k^2$ with $q_k = c_k^{\top} v_T$, then $g(x) = v_T(x)^{\top} A\, v_T(x)$ with
+$A = \sum_k c_k c_k^{\top} \psd$. Hence
+$\sum_x y(x) g(x) = \ip{A}{M(y)} \ge 0$ whenever $M(y) \psd$.
+\end{proof}
+
+This condition is necessary but not sufficient, so it gives only lower bounds. Xu and
+Qiu~\cite{XuQ21} study the converse direction, from sum-of-squares representations to exact
+algorithms. To find $y$, we minimize $\sum_x y(x) g(x)$ subject to $M(y) \psd$ and
+$\sum_x |y(x)| \le 1$ numerically. We round $y$ to multiples of $10^{-6}$ and add a small uniform
+weight, which makes $M(y)$ positive definite and keeps the sum negative. We then check the rounded
+vector exactly.
+
+\subsection{Dual certificates for the semidefinite program}
+
+When the sum-of-squares relaxation is too weak, we certify infeasibility of $P(f,T)$ directly by
+weak duality.
+
+\begin{proposition}
+\label{prop:dual}
+Let $T \ge 1$, and let $Y_0, \dots, Y_{T-1}$ and $Z$ be rational symmetric $2^n \times 2^n$ matrices, with
+$Z_{xy} = 0$ whenever $f(x) = f(y)$. Define
+\[
+  C^{(t)}_i = Y_t - S_i \circ Y_{t+1} \quad (0 \le t < T - 1), \qquad
+  C^{(T-1)}_i = Y_{T-1} + S_i \circ Z ,
+\]
+for $0 \le i \le n$.
+If every $C^{(t)}_i \psd$ and $\ip{Y_0}{J} < 0$, then $P(f,T)$ is infeasible and $\QE(f) > T$.
+\end{proposition}
+
+\begin{proof}
+Let $M^{(t)}_i$ be feasible. Pair~\eqref{eq:c1} with $Y_0$, each equation~\eqref{eq:c2} with
+$Y_t$, and~\eqref{eq:c3} with $Z$. Since $Z$ vanishes where $f(x) = f(y)$ and $F$ vanishes where
+$f(x) \ne f(y)$, we have $\ip{Z}{F} = 0$. Since $\ip{Y}{S \circ M} = \ip{S \circ Y}{M}$, summing gives
+\[
+  \ip{Y_0}{J}
+  = \sum_{t < T-1} \sum_i \ip{Y_t - S_i \circ Y_{t+1}}{M^{(t)}_i}
+  + \sum_i \ip{Y_{T-1} + S_i \circ Z}{M^{(T-1)}_i}
+  = \sum_{t,i} \ip{C^{(t)}_i}{M^{(t)}_i} \ge 0,
+\]
+because the inner product of two positive semidefinite matrices is nonnegative. This contradicts
+$\ip{Y_0}{J} < 0$. Theorem~\ref{thm:bss} then gives $\QE(f) > T$.
+\end{proof}
+
+We find certificates by minimizing $\ip{Y_0}{J}$ subject to $C^{(t)}_i - \mu I \psd$ for a fixed
+margin $\mu = 10^{-6}$ and $|(Y_0)_{xy}| \le 1$. The margin makes every slack matrix positive
+definite, so rounding the entries to multiples of $10^{-9}$ keeps them positive semidefinite. Xu
+et al.~\cite{XuZWXL26} give a certificate of the same kind for $\EXACT^5_{3,4}$,
+reconstructed over $\Q$ from a numerical solution.
+
+\subsection{Decision trees over parities}
+
+\begin{proposition}
+\label{prop:tree}
+If $f$ is computed by a decision tree of depth $T$ whose internal nodes query either a bit $x_i$
+or a parity $x_i \oplus x_j$ with $i \ne j$, then $\QE(f) \le T$.
+\end{proposition}
+
+\begin{proof}
+One phase-oracle query computes $x_i \oplus x_j$ exactly. Prepare
+$(\ket{i} + \ket{j})/\sqrt 2$, query to get $((-1)^{x_i}\ket{i} + (-1)^{x_j}\ket{j})/\sqrt 2$, and
+measure in the basis $(\ket{i} \pm \ket{j})/\sqrt 2$. This is Deutsch's
+algorithm in the form of Cleve et al.~\cite{CleveEMM98}. A single bit $x_i$ is the case $j = 0$. Running the tree
+and computing each node's query this way uses one query per level. The intermediate measurements
+can be deferred to the end, as usual, so this is a query algorithm in the sense of
+Section~\ref{sec:prelim}. Paths of different lengths are
+padded with idle queries.
+\end{proof}
+
+For $\NUpperTree$ of the four-bit classes with $\QE < D$, an exhaustive search over such trees reaches the
+value of the numerical table. The certificate is the tree, checked on all $16$ inputs.
+
+\subsection{Rational feasible points by facial reduction}
+\label{sec:face}
+
+A rational point of $P(f,T)$ proves $\QE(f) \le T$ by Theorem~\ref{thm:bss}, without writing down
+any unitary. Rounding a numerical solution does not produce one. Condition~\eqref{eq:c1} forces the
+layer-$0$ matrices to sum to the rank-one matrix $J$, so every feasible point lies on the boundary of
+the positive semidefinite cone. A rounded point either violates an equality or has a slightly
+negative eigenvalue. Following the idea of facial reduction~\cite{BorweinW81}, we search on a
+smaller face of the cone and shrink it until it contains a point with a positive margin.
+
+\paragraph{The Fourier face.} After $t$ queries, every amplitude is a polynomial of degree at most
+$t$ (Lemma~\ref{lem:poly}). The Gram matrices of an actual algorithm therefore have the form
+$M^{(t)}_i = W_t^{\top} Y^{(t)}_i W_t$, where the rows of $W_t$ are the characters $\chi_S$ with
+$|S| \le t$ and $Y^{(t)}_i$ is a small positive semidefinite matrix. We restrict the search to such
+matrices. This loses no algorithm, and $W_t$ is a rational basis. We keep a separate matrix
+$W^{(t)}_i$ for each layer $t$ and query index $i$, initially all equal to $W_t$.
+
+\paragraph{Forced kernel directions.} On this face the numerical optimum of the smallest
+eigenvalue of the $Y^{(t)}_i$ can still be zero, because the output
+condition~\eqref{eq:c3} forces further kernel vectors. We compute them numerically for each $Y^{(t)}_i$ and round
+them to rational vectors with small denominators. If the rows of $Q$ span their orthogonal
+complement, we replace $W^{(t)}_i$ by $Q W^{(t)}_i$. We repeat until the largest achievable margin is positive. At four bits every kernel
+vector found this way had denominators $1$, $3$ or $5$.
+
+\paragraph{Rounding and exact restoration.} On the reduced face we maximize the margin, scale each
+row of each $W^{(t)}_i$ to integers, round the entries of every $Y^{(t)}_i$ to multiples of $10^{-9}$, and
+restore all linear constraints exactly. Equations \eqref{eq:c1}--\eqref{eq:c3} are linear in the
+entries of the $Y^{(t)}_i$. We solve for a set of pivot variables by exact sparse Gaussian
+elimination and keep the rounded values of the others. The certificate is the list of integer
+matrices $W^{(t)}_i$ and rational symmetric matrices $Y^{(t)}_i$.
+
+\begin{proposition}
+\label{prop:point}
+Let $T \ge 1$. For $0 \le t < T$ and $0 \le i \le n$ let $W^{(t)}_i$ be a real $r \times 2^n$
+matrix and $Y^{(t)}_i$ a real symmetric $r \times r$ matrix, with $r = r(t,i)$. If every
+$Y^{(t)}_i$ is positive semidefinite and the matrices
+$M^{(t)}_i = (W^{(t)}_i)^{\top} Y^{(t)}_i W^{(t)}_i$ satisfy \eqref{eq:c1}--\eqref{eq:c3}
+exactly, then $\QE(f) \le T$.
+\end{proposition}
+
+\begin{proof}
+$W^{\top} Y W$ is positive semidefinite whenever $Y$ is, so the $M^{(t)}_i$ are a feasible point of
+$P(f,T)$. Apply Theorem~\ref{thm:bss}.
+\end{proof}
+
+\subsection{Exact checking}
+\label{sec:checkers}
+
+Two programs check the certificates. Both reject a feasible point whose number of layers or query
+indices differs from the one claimed. The second also rejects any certificate whose number of
+variables differs from the table's, or that contains a number other than an exact integer or
+rational. The first, \code{verify} in the ancillary files, tests
+positive semidefiniteness of a rational symmetric matrix by symmetric Gaussian elimination
+($LDL^{\top}$). It rejects a negative pivot, and accepts a zero pivot only if the rest of its row
+is zero. It takes the classes from the per-class table rather than enumerating them. For feasible points
+it rebuilds each $2^n \times 2^n$ matrix $M^{(t)}_i$ and tests it directly. It simulates each
+parity decision tree as a circuit on all inputs in exact arithmetic over $\Q(\sqrt 2)$. It then
+combines the analytic bounds with the checked certificates and confirms that the lower and upper
+bound of every class meet.
+
+The second, \code{query\_certificates}, shares no code with the first and uses only the Python
+standard library. It reads the certificate files and differs wherever it can:
+\begin{itemize}
+  \item it enumerates the NPN classes itself and computes degree (by the M\"obius transform),
+    $D(f)$ and the $\AND$ bound by its own recursions;
+  \item it checks sum-of-squares certificates in the Fourier basis rather than the monomial
+    basis;
+  \item for feasible points it tests only the small $Y^{(t)}_i$ for positive semidefiniteness and
+    uses Proposition~\ref{prop:point}; the large matrices are checked only for the linear
+    constraints;
+  \item it checks the trees of Proposition~\ref{prop:tree} classically, not by simulating
+    unitaries;
+  \item it decides positive semidefiniteness by Sylvester's criterion: all leading principal
+    minors positive, computed by fraction-free Bareiss elimination~\cite{Bareiss68} on the matrix
+    scaled to integers. If that test fails, it decides from the exact characteristic polynomial,
+    computed through Hessenberg form over $\Q$. Writing
+    $\det(\lambda I - A) = \sum_{k=0}^m c_k \lambda^{m-k}$, a real symmetric $A$ is positive
+    semidefinite if and only if $(-1)^k c_k \ge 0$ for every $k$. Necessity follows from Vieta's
+    formulas; sufficiency holds because the polynomial then has no negative root.
+\end{itemize}
+Every matrix the second program tests for positive semidefiniteness is positive definite
+(1803 at four bits, 1094 at five), so it never needs the characteristic polynomial on the
+certificates. Its tests exercise that path
+against known matrices and NumPy. Its thirteen tests also tamper with each kind of certificate and check that it is rejected. A version whose positive-semidefiniteness test always accepts fails
+three of them.

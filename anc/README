@@ -1,0 +1,32 @@
+Ancillary files for "The exact quantum query complexity of every four-bit Boolean function,
+with exact certificates".
+
+Layout (same paths as in the source repository):
+
+  research/query/data/n4-rigor.csv          per-class table: bounds and their sources
+  research/query/sos/n4-*.json              sum-of-squares certificates (Proposition 3.1)
+  research/query/bss/n4-*.json              dual certificates (Proposition 3.2)
+  research/query/exact/n4-*.json            parity decision trees (Proposition 3.3)
+  research/query/bss_upper/n4-*.json        rational feasible points (Proposition 3.4)
+  research/query/data/n5-prove-sample*      five-bit sample and its certificates (Section 6)
+  research/query/data/yyh24-theorems.json   record of the check of Section 5
+  research/query/data/mjm15-appendix-a1.csv the numerical table of Montanaro et al., Appendix A.1
+  research/query/*.py                       the first checker and the search code
+  checks/query_certificates.py              the second, independent checker
+
+Certificate files store rationals as strings "p/q". A feasible point stores integer matrices W
+and rational matrices Y per layer t and query index i; M = W^T Y W.
+
+Commands, run from this directory:
+
+  python3 checks/query_certificates.py      second checker, standard library only
+                                            (four bits, then the five-bit sample)
+  python3 -m research.query.verify          first checker, four bits (needs numpy)
+  python3 -m research.query.verify research/query/data/n5-prove-sample-certificates
+  python3 -m research.query.yyh24           Section 5: the premise, tables and facts
+  python3 -m research.query.yyh24_theorems  Section 5: the exhaustive check (rewrites the record)
+  python3 -m research.query.mjm15           comparison with Montanaro et al.
+
+The searches that found the certificates (sos.find, bss_dual.find, bss_face.certify) also need
+cvxpy and clarabel; bss_sdpa (the extended-precision solve of Section 6) also needs mpmath
+and the sdpa_gmp binary. None of them is needed to check anything.

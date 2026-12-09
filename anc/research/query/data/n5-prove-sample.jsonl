@@ -1,0 +1,200 @@
+{"table": "00000000", "d": 0, "degree": 0, "lower": 0, "upper": 0, "steps": []}
+{"table": "00000001", "d": 5, "degree": 5, "lower": 5, "upper": 5, "steps": []}
+{"table": "00000003", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": []}
+{"table": "00000006", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000007", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000000f", "d": 3, "degree": 3, "lower": 3, "upper": 3, "steps": []}
+{"table": "00000016", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000017", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000018", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000019", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000001b", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": []}
+{"table": "0000001e", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000001f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000003c", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "0000003d", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 43.9]]}
+{"table": "0000003f", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "00000069", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000006b", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.3]]}
+{"table": "0000006f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000007e", "d": 5, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 100.3]]}
+{"table": "0000007f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.4]]}
+{"table": "000000ff", "d": 2, "degree": 2, "lower": 2, "upper": 2, "steps": []}
+{"table": "00000116", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000117", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000118", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000119", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000011a", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000011b", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000011e", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000011f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000012c", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000012d", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000012f", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": []}
+{"table": "0000013c", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000013d", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": []}
+{"table": "0000013e", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000013f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000168", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000169", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000016a", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000016b", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000016e", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000016f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000017e", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000017f", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000180", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000181", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000182", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000183", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000186", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000187", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000189", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": []}
+{"table": "0000018b", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000018f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000196", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000197", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000198", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "00000199", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000019a", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000019b", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000019e", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000019f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001a8", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001a9", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001aa", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001ab", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": []}
+{"table": "000001ac", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001ad", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": []}
+{"table": "000001ae", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001af", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001bc", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001bd", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001be", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001bf", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001e8", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001e9", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001ea", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001eb", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001ee", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001ef", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": []}
+{"table": "000001fe", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "000001ff", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]]}
+{"table": "0000033c", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "0000033d", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000033f", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "00000356", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 41.3]]}
+{"table": "00000357", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 38.5]]}
+{"table": "00000358", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.1]]}
+{"table": "00000359", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 158.0]]}
+{"table": "0000035a", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": [["lower", 4, "bss_dual", 59.4]]}
+{"table": "0000035b", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 146.0]]}
+{"table": "0000035e", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 150.0]]}
+{"table": "0000035f", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "bss_feasible_point", 131.0]]}
+{"table": "00000368", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.4]]}
+{"table": "00000369", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.3]]}
+{"table": "0000036a", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 165.0]]}
+{"table": "0000036b", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.3]]}
+{"table": "0000036c", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000036d", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000036e", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 150.0]]}
+{"table": "0000036f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 41.7]]}
+{"table": "0000037c", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000037d", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 41.2]]}
+{"table": "0000037e", "d": 5, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 161.0]]}
+{"table": "0000037f", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 44.4]]}
+{"table": "000003c0", "d": 4, "degree": 3, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "000003c1", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000003c3", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "000003c5", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": [["lower", 4, "sos", 0.2]]}
+{"table": "000003c6", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000003c7", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000003cf", "d": 3, "degree": 3, "lower": 3, "upper": 3, "steps": []}
+{"table": "000003d4", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000003d5", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 147.0]]}
+{"table": "000003d6", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000003d7", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 36.9]]}
+{"table": "000003d8", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": [["lower", 4, "sos", 0.2]]}
+{"table": "000003d9", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 150.0]]}
+{"table": "000003db", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "bss_feasible_point", 140.0]]}
+{"table": "000003dc", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000003dd", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "bss_feasible_point", 135.0]]}
+{"table": "000003de", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 157.0]]}
+{"table": "000003df", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 41.5]]}
+{"table": "000003fc", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "000003fd", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 39.8]]}
+{"table": "000003ff", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "00000660", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "00000661", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.1]]}
+{"table": "00000662", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 37.2]]}
+{"table": "00000663", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "00000666", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "00000667", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "00000669", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.1]]}
+{"table": "0000066b", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000066f", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "00000672", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "00000673", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 148.0]]}
+{"table": "00000676", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 31.7]]}
+{"table": "00000677", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 139.0]]}
+{"table": "00000678", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "00000679", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000067a", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 156.0]]}
+{"table": "0000067b", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000067e", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 37.1]]}
+{"table": "0000067f", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 135.0]]}
+{"table": "00000690", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "00000691", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "00000693", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "00000696", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 42.0]]}
+{"table": "00000697", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "0000069f", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "000006b0", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006b1", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006b2", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006b3", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006b4", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006b5", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006b6", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006b7", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": [["lower", 4, "sos", 0.2]]}
+{"table": "000006b9", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006bb", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 49.5]]}
+{"table": "000006bd", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 164.0]]}
+{"table": "000006bf", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 42.0]]}
+{"table": "000006f0", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006f1", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006f2", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000006f3", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 152.0]]}
+{"table": "000006f6", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "000006f7", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 143.0]]}
+{"table": "000006f9", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "000006fb", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 41.7]]}
+{"table": "000006ff", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "00000776", "d": 5, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 140.0]]}
+{"table": "00000777", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 116.0]]}
+{"table": "00000778", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 31.1]]}
+{"table": "00000779", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 41.7]]}
+{"table": "0000077a", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 142.0]]}
+{"table": "0000077b", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 40.5]]}
+{"table": "0000077e", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 136.0]]}
+{"table": "0000077f", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "000007b0", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000007b1", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000007b3", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": [["lower", 4, "bss_dual", 39.4]]}
+{"table": "000007b4", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.3]]}
+{"table": "000007b5", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 38.8]]}
+{"table": "000007b6", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}
+{"table": "000007b7", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 127.0]]}
+{"table": "000007bc", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "bss_feasible_point", 47.0]]}
+{"table": "000007bd", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 137.0]]}
+{"table": "000007bf", "d": 4, "degree": 4, "lower": 4, "upper": 4, "steps": [["lower", 4, "bss_dual", 41.8]]}
+{"table": "000007e0", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 3, "hybrid", 0.0]]}
+{"table": "000007e1", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 37.0]]}
+{"table": "000007e2", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 31.7]]}
+{"table": "000007e3", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 145.0]]}
+{"table": "000007e6", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "bss_feasible_point", 143.0]]}
+{"table": "000007e7", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 125.0]]}
+{"table": "000007e9", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 135.0]]}
+{"table": "000007eb", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 39.6]]}
+{"table": "000007ef", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 43.9]]}
+{"table": "000007f0", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]]}

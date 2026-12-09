@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The exact quantum query complexity of every four-bit Boolean function, with exact certificates"
+authors:
+  - name: "Jason Devers"
+license: CC-BY-4.0
+type: article

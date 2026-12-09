@@ -1,0 +1,64 @@
+\section{Five bits}
+\label{sec:five-bit}
+
+There are $616126$ NPN classes of five-bit functions~\cite{OEISA000370}, too many for the
+semidefinite programs above to cover. We give one more rigorous upper bound, which rests on the
+proven four-bit table, and test the whole pipeline on a sample.
+
+\begin{proposition}[hybrid bound]
+\label{prop:hybrid}
+For $f$ on $n$ variables, a bit $i$ and $c \in \{0,1\}$, let $g_c = f|_{x_i = c}$. For
+$i \ne j$, let $g_c$ be $f$ with $x_j$ replaced by $x_i \oplus c$, as a function of the other $n-1$
+variables. In either case
+\[
+  \QE(f) \le 1 + \max_{c \in \{0,1\}} \QE(g_c).
+\]
+\end{proposition}
+
+\begin{proof}
+One query computes $x_i$, or $x_i \oplus x_j$, exactly (Proposition~\ref{prop:tree}). Measure the
+result $c$ and run an exact algorithm for $g_c$ on the remaining variables, padded with idle
+queries to the longer of the two branches. On every input $x$ this outputs $g_c$ evaluated at the
+remaining bits of $x$, which is $f(x)$. As in Proposition~\ref{prop:tree}, the measurement can be
+deferred to the end.
+\end{proof}
+
+At five bits the branches $g_c$ have four variables, so Theorem~\ref{thm:main} makes the right side
+rigorous. Its certificate is just the split: which bit or pair was used, and the two branch tables,
+which the checkers recompute and look up in the proven table. The search over splits takes
+milliseconds per function.
+
+\paragraph{A sample.} We applied the pipeline to the first $\NFiveSample$ five-bit classes in
+increasing order of least truth table. It starts from the interval
+\[
+  \bigl[\max(\ceil{\deg(f)/2},\ \text{AND bound}),\ \min(D(f),\ \text{hybrid bound})\bigr].
+\]
+While the interval is open, it tries a sum-of-squares certificate and then a dual certificate at the lower end, and
+then a rational feasible point. These classes are not a uniform sample. Least representatives
+are sparse functions, so the proportions below say nothing about five-bit functions in general.
+
+$\QE$ is proven for all $\NFiveSample$ classes: $\NFiveValThree$ have value $3$,
+$\NFiveValFour$ have value $4$, and the other $\NFiveValOthers$ have values $0$, $2$ and $5$. The upper bounds come from
+the hybrid bound for $\NFiveHybrid$ classes, from $D(f)$ for $\NFiveByD$ and from a rational
+feasible point for $\NFivePointClosed$. The lower bounds use $\NFiveSOS$ sum-of-squares and
+$\NFiveDual$ dual certificates beyond the analytic bounds. In all, $\NFiveCerts$ certificate files
+are included: $\NFiveSOS$ sum-of-squares, $\NFiveDual$ dual, $\NFivePoints$ feasible points, and
+one hybrid split for each of the $\NFiveHybridCerts$ classes where the hybrid bound improved on
+$D(f)$, including classes where a feasible point later lowered it. Both checkers accept all of
+them: the second checker in under a minute, and the first, which rebuilds every
+$32 \times 32$ matrix $M^{(t)}_i$, in under two minutes.
+
+For $30$ of the classes with value $3$, double precision was not enough. For ten of them the
+double-precision solver finds $P(f,3)$ feasible only to within residuals between
+$4 \times 10^{-9}$ and $4 \times 10^{-7}$, which alone does not separate an exact algorithm from a near-exact one: the numerical table lists success
+probability $1$ for $\EXACT^5_{3,4}$ at three queries, yet its $\QE$ is $4$ and every
+three-query algorithm for it errs by at least about $5.8 \times 10^{-10}$~\cite{XuZWXL26}. The
+facial reduction of Section~\ref{sec:face} also failed at double precision, because the forced
+kernel directions could not be told apart from noise. We therefore eliminate the linear
+constraints of the reduced problem exactly, which leaves $18$ blocks of size at most $16$, and
+solve it with the multiple-precision solver SDPA-GMP~\cite{Nakata10} at $100$ bits. For the first
+class, a solve at $150$ bits puts the kernel eigenvalues at about $10^{-35}$ and the others at
+least $6 \times 10^{-3}$. In every class the kernel directions round to rationals with
+denominators at most $39$, and one reduction step gives a face with a positive margin. Rounding and exact restoration as in
+Section~\ref{sec:face} then give a rational feasible point, and both checkers accept it. Each
+class took about $2.5$ minutes on one core. As before, the solver only proposes the point.

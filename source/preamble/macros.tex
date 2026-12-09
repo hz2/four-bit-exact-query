@@ -1,0 +1,18 @@
+% generic and domain macros
+\newcommand{\ceil}[1]{\left\lceil #1 \right\rceil}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\QE}{Q_E}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\SEL}{\mathrm{SEL}}
+\newcommand{\EXACT}{\mathrm{EXACT}}
+\newcommand{\AND}{\mathrm{AND}}
+\newcommand{\OR}{\mathrm{OR}}
+\newcommand{\had}{\circ}
+\newcommand{\ip}[2]{\langle #1, #2 \rangle}
+\newcommand{\psd}{\succeq 0}
+
+% generated table rows: the primitive input is expandable, so it works inside alignments
+\makeatletter
+\newcommand{\rows}[1]{\@@input generated/#1.tex }
+\makeatother

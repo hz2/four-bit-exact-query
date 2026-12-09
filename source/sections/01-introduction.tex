@@ -1,0 +1,93 @@
+\section{Introduction}
+\label{sec:intro}
+
+The exact quantum query complexity $\QE(f)$ of a Boolean function $f\colon\{0,1\}^n\to\{0,1\}$
+is the least number of queries to the input made by a quantum algorithm that outputs $f(x)$ with
+probability one on every input $x$. It is known exactly for few families of functions: $\OR$,
+$\AND$ and parity~\cite{BealsBCMW01}, several symmetric functions such as $\EXACT$ and
+threshold functions~\cite{AmbainisIS13,AmbainisIN17}, and the functions with $\QE \le 1$, which are constants, literals and two-bit parities up to equivalence~\cite{ChenYL20}.
+
+For small $n$ there is a complete method. Barnum, Saks and Szegedy~\cite{BarnumSS03} showed that
+a $T$-query algorithm with a given error exists if and only if a semidefinite program is
+feasible. Montanaro, Jozsa and Mitchison~\cite{MontanaroJM15} solved this program numerically for
+every function on at most four bits, and for the symmetric functions on five and six bits. Their
+tables are the standard reference for small exact query complexity, and other work builds on
+them. They state plainly that the tables are numerical: an entry means that ``the SDP solver
+claims a solution with success probability greater than 0.999'', which ``does not strictly
+speaking imply the existence of an exact algorithm''~\cite[Appendix~A]{MontanaroJM15}.
+
+The caveat matters. Xu, Zhang, Wu, Xue and Liu~\cite{XuZWXL26} recently proved that the five-bit
+symmetric function $\EXACT^5_{3,4}$ has $\QE = 4$, although the numerical table lists success
+probability $1$ at three queries. They bound the error of every three-query algorithm below by
+about $5.8 \times 10^{-10}$. A solver at its usual tolerance cannot separate such a near-exact
+algorithm from an exact one. Results built on the numerical tables therefore carry an
+assumption. The clearest case is the characterization of the functions with $\QE = 2$ by Ye, Yang
+and Huang~\cite{YeYH24}. Its abstract states the result ``Assuming the
+correctness of the numerical result for $n = 4$'', and its theorems for five or more variables
+assume the corresponding equation. Li~\cite{Li26} later proved one consequence,
+that such functions depend on at most six variables, by a direct analytic argument.
+
+\paragraph{Results.} We prove the four-bit table. Our main result is the following.
+
+\begin{theorem}[informal version of Theorem~\ref{thm:main}]
+For each of the $\NClasses$ NPN equivalence classes of Boolean functions on four bits there is a
+lower-bound certificate and an upper-bound certificate for the same value of $\QE$, both checked
+in exact rational arithmetic. For all $\NMJMCompared$ nondegenerate classes, the value equals the
+one in the numerical table of Montanaro, Jozsa and Mitchison.
+\end{theorem}
+
+No step of the proof depends on a floating-point number. A numerical solver is used only to find
+candidate certificates; each certificate is then rounded to rational numbers and checked exactly.
+We use four kinds of certificates (Section~\ref{sec:certificates}):
+\begin{itemize}
+  \item \emph{analytic lower bounds:} the polynomial method $\QE(f) \ge \ceil{\deg(f)/2}$ and the
+    bound from a restriction of $f$ equal to $\AND$ or $\OR$ of $k$ literals;
+  \item \emph{sum-of-squares certificates:} a $T$-query exact algorithm makes both $f$ and $1-f$
+    sums of squares of polynomials of degree at most $T$ on the cube, and a rational dual vector
+    can show that one of them is not;
+  \item \emph{dual certificates} for the Barnum--Saks--Szegedy program: rational matrices whose
+    slack matrices are positive semidefinite and whose objective is negative, so the program has
+    no feasible point;
+  \item \emph{upper bounds:} decision trees whose queries are single bits or parities of two bits,
+    and rational feasible points of the Barnum--Saks--Szegedy program. Every feasible point lies
+    on the boundary of the positive semidefinite cone, so a rounded numerical solution is never
+    feasible. We make rounding work by facial reduction: the Gram matrices after $t$ queries
+    live on the span of the Fourier characters of degree at most $t$, and the few remaining
+    kernel directions turn out to be rational.
+\end{itemize}
+Two independently written programs check all $\NCerts$ certificate files and recompute the
+analytic bounds. They share only the certificate files and use different algorithms, including
+different tests for positive semidefiniteness (Section~\ref{sec:checkers}).
+
+\paragraph{Consequences.} Ye, Yang and Huang's characterization now holds without its hypothesis
+(Theorem~\ref{thm:yyh}). Up to equivalence, the nondegenerate Boolean functions with $\QE = 2$
+are exactly their $27$ functions on two to six variables, and none depend on seven or more. We
+also check their five- and six-bit theorems by exhaustive computation from their structural
+lemma, independently of their case analysis. We report two small corrections, neither of which
+affects a proof (Section~\ref{sec:two-query}).
+
+At five bits we prove a one-query hybrid upper bound, $\QE(f) \le 1 + \max_c \QE(g_c)$ over
+splits of $f$ by a bit or a two-bit parity, whose right side is now rigorous. Together with the
+same kinds of certificates it determines $\QE$ for all of the first $\NFiveSample$ five-bit
+NPN classes (Section~\ref{sec:five-bit}). For $\NFivePoints$ of them the upper bound is a rational
+feasible point, and $30$ of these needed an extended-precision solve before facial reduction
+could round them.
+
+\paragraph{Related work.} Sum-of-squares representations of Boolean functions were connected to
+exact quantum query algorithms by Xu and Qiu~\cite{XuQ21}. Xu et al.~\cite{XuZWXL26} give a
+rational dual certificate for the Barnum--Saks--Szegedy program for $\EXACT^5_{3,4}$, checked in
+exact arithmetic, in a layered Fourier-Gram formulation close to the one we use for upper bounds.
+Uyanık~\cite{Uyanik19} evaluates exact query complexities by semidefinite programming. Rounding numerical semidefinite solutions to exact rational certificates
+is standard in sum-of-squares programming~\cite{PeyrlP08}, and facial
+reduction~\cite{BorweinW81} is the standard remedy when no strictly feasible point exists. To
+our knowledge, as of December 2026, no earlier work proves the complete four-bit table. Montanaro
+et al.\ give explicit exact algorithms for every function on three bits and for some four-bit
+functions, such as $\EXACT^4_2$~\cite{MontanaroJM15}, and the works above treat individual
+functions or families.
+
+\paragraph{Organization.} Section~\ref{sec:prelim} fixes notation and the semidefinite program.
+Section~\ref{sec:certificates} proves that each certificate type is sound and describes how it
+is found and checked. Section~\ref{sec:four-bit} gives the four-bit theorem, and
+Section~\ref{sec:two-query} the consequence for two queries. Section~\ref{sec:five-bit} treats
+five bits. Section~\ref{sec:discussion} states what the proof rests on. The full per-class
+table is in Appendix~\ref{app:table}.

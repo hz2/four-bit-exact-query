@@ -1,0 +1,28 @@
+{
+  "class": 13,
+  "table": "003c",
+  "d": 3,
+  "sdp_q_e": 2,
+  "status": "exact_found",
+  "field": "Q(sqrt(2))",
+  "queries": 2,
+  "model": "phase_oracle_with_idle_index",
+  "stages": [
+    {
+      "0": [
+        1,
+        2
+      ]
+    },
+    {
+      "1": [
+        3
+      ]
+    }
+  ],
+  "outputs": {
+    "0": 0,
+    "1": 1,
+    "3": 0
+  }
+}

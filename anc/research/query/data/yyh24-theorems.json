@@ -1,0 +1,44 @@
+{
+  "5": {
+    "n": 5,
+    "g0": 12,
+    "g1": 1552,
+    "candidates": 18624,
+    "after_filters": 12,
+    "classes": 4,
+    "survivor_classes": {
+      "06609ff9": {
+        "closed_by": "isomorphic to f26"
+      },
+      "066ff660": {
+        "closed_by": "isomorphic to f27"
+      },
+      "069ff960": {
+        "closed_by": "isomorphic to f28"
+      },
+      "06f6f606": {
+        "closed_by": "isomorphic to f25"
+      }
+    },
+    "f_n_not_reached": [],
+    "seconds": 1.3
+  },
+  "6": {
+    "n": 6,
+    "g0": 4,
+    "g1": 6342,
+    "candidates": 25368,
+    "after_filters": 2,
+    "classes": 1,
+    "survivor_classes": {
+      "06609ff99ff90660": {
+        "closed_by": "isomorphic to f29"
+      }
+    },
+    "f_n_not_reached": [],
+    "seconds": 2.8
+  },
+  "lemma6": {
+    "restriction_nondegenerate_and_not_f29": true
+  }
+}

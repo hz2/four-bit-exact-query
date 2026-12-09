@@ -1,0 +1,145 @@
+\begin{thebibliography}{10}
+
+\bibitem{AmbainisIN17}
+Andris Ambainis, J\={a}nis Iraids, and Daniel Nagaj.
+\newblock Exact quantum query complexity of {EXACT}$_{k,l}^n$.
+\newblock In {\em SOFSEM 2017: Theory and Practice of Computer Science}, volume
+  10139 of {\em Lecture Notes in Computer Science}, pages 243--255, 2017.
+\newblock \href {https://doi.org/10.1007/978-3-319-51963-0_19}
+  {\path{doi:10.1007/978-3-319-51963-0_19}}.
+
+\bibitem{AmbainisIS13}
+Andris Ambainis, J\={a}nis Iraids, and Juris Smotrovs.
+\newblock Exact quantum query complexity of {EXACT} and {THRESHOLD}.
+\newblock In {\em 8th Conference on the Theory of Quantum Computation,
+  Communication and Cryptography (TQC 2013)}, volume~22 of {\em LIPIcs}, pages
+  263--269, 2013.
+\newblock \href {https://doi.org/10.4230/LIPIcs.TQC.2013.263}
+  {\path{doi:10.4230/LIPIcs.TQC.2013.263}}.
+
+\bibitem{Bareiss68}
+Erwin~H. Bareiss.
+\newblock Sylvester's identity and multistep integer-preserving {G}aussian
+  elimination.
+\newblock {\em Mathematics of Computation}, 22(103):565--578, 1968.
+\newblock \href {https://doi.org/10.1090/S0025-5718-1968-0226829-0}
+  {\path{doi:10.1090/S0025-5718-1968-0226829-0}}.
+
+\bibitem{BarnumSS03}
+Howard Barnum, Michael Saks, and Mario Szegedy.
+\newblock Quantum query complexity and semi-definite programming.
+\newblock In {\em 18th IEEE Annual Conference on Computational Complexity},
+  pages 179--193, 2003.
+\newblock \href {https://doi.org/10.1109/CCC.2003.1214419}
+  {\path{doi:10.1109/CCC.2003.1214419}}.
+
+\bibitem{BealsBCMW01}
+Robert Beals, Harry Buhrman, Richard Cleve, Michele Mosca, and Ronald de~Wolf.
+\newblock Quantum lower bounds by polynomials.
+\newblock {\em Journal of the ACM}, 48(4):778--797, 2001.
+\newblock arXiv:quant-ph/9802049.
+\newblock \href {https://doi.org/10.1145/502090.502097}
+  {\path{doi:10.1145/502090.502097}}.
+
+\bibitem{BorweinW81}
+Jon~M. Borwein and Henry Wolkowicz.
+\newblock Facial reduction for a cone-convex programming problem.
+\newblock {\em Journal of the Australian Mathematical Society, Series A},
+  30(3):369--380, 1981.
+\newblock \href {https://doi.org/10.1017/S1446788700017250}
+  {\path{doi:10.1017/S1446788700017250}}.
+
+\bibitem{ChenYL20}
+Weijiang Chen, Zekun Ye, and Lvzhou Li.
+\newblock Characterization of exact one-query quantum algorithms.
+\newblock {\em Physical Review A}, 101(2):022325, 2020.
+\newblock \href {https://doi.org/10.1103/PhysRevA.101.022325}
+  {\path{doi:10.1103/PhysRevA.101.022325}}.
+
+\bibitem{CleveEMM98}
+Richard Cleve, Artur Ekert, Chiara Macchiavello, and Michele Mosca.
+\newblock Quantum algorithms revisited.
+\newblock {\em Proceedings of the Royal Society of London, Series A},
+  454(1969):339--354, 1998.
+\newblock \href {https://doi.org/10.1098/rspa.1998.0164}
+  {\path{doi:10.1098/rspa.1998.0164}}.
+
+\bibitem{DiamondB16}
+Steven Diamond and Stephen Boyd.
+\newblock {CVXPY}: A {P}ython-embedded modeling language for convex
+  optimization.
+\newblock {\em Journal of Machine Learning Research}, 17(83):1--5, 2016.
+
+\bibitem{GoulartC24}
+Paul~J. Goulart and Yuwen Chen.
+\newblock Clarabel: An interior-point solver for conic programs with quadratic
+  objectives, 2024.
+\newblock arXiv:2405.12762.
+
+\bibitem{Li26}
+Yaqiao Li.
+\newblock Two exact quantum queries use at most six variables, 2026.
+\newblock arXiv:2610.34079.
+
+\bibitem{MontanaroJM15}
+Ashley Montanaro, Richard Jozsa, and Graeme Mitchison.
+\newblock On exact quantum query complexity.
+\newblock {\em Algorithmica}, 71(4):775--796, 2015.
+\newblock Numbering follows arXiv:1111.0475v2.
+\newblock \href {https://doi.org/10.1007/s00453-013-9826-8}
+  {\path{doi:10.1007/s00453-013-9826-8}}.
+
+\bibitem{Nakata10}
+Maho Nakata.
+\newblock A numerical evaluation of highly accurate multiple-precision
+  arithmetic version of semidefinite programming solver: {SDPA-GMP}, {-QD} and
+  {-DD}.
+\newblock In {\em 2010 IEEE International Symposium on Computer-Aided Control
+  System Design}, pages 29--34, 2010.
+\newblock \href {https://doi.org/10.1109/CACSD.2010.5612693}
+  {\path{doi:10.1109/CACSD.2010.5612693}}.
+
+\bibitem{OEISA000370}
+{OEIS Foundation Inc.}
+\newblock Number of {NPN}-equivalence classes of {B}oolean functions of n or
+  fewer variables.
+\newblock The On-Line Encyclopedia of Integer Sequences, entry A000370.
+\newblock \url{https://oeis.org/A000370}.
+
+\bibitem{PeyrlP08}
+Helfried Peyrl and Pablo~A. Parrilo.
+\newblock Computing sum of squares decompositions with rational coefficients.
+\newblock {\em Theoretical Computer Science}, 409(2):269--281, 2008.
+\newblock \href {https://doi.org/10.1016/j.tcs.2008.09.025}
+  {\path{doi:10.1016/j.tcs.2008.09.025}}.
+
+\bibitem{Uyanik19}
+K{\i}van{\c{c}} Uyan{\i}k.
+\newblock Evaluation of exact quantum query complexities by semidefinite
+  programming.
+\newblock {\em Quantum Information Processing}, 18(6):177, 2019.
+\newblock \href {https://doi.org/10.1007/s11128-019-2297-3}
+  {\path{doi:10.1007/s11128-019-2297-3}}.
+
+\bibitem{XuQ21}
+Guoliang Xu and Daowen Qiu.
+\newblock From the sum-of-squares representation of a {B}oolean function to an
+  optimal exact quantum query algorithm.
+\newblock {\em Quantum Information Processing}, 20(1):33, 2021.
+\newblock \href {https://doi.org/10.1007/s11128-020-02975-0}
+  {\path{doi:10.1007/s11128-020-02975-0}}.
+
+\bibitem{XuZWXL26}
+Guoliang Xu, Haoran Zhang, Mengfan Wu, Songyao Xue, and Mingke Liu.
+\newblock Exact quantum query complexity of the five-bit symmetric {B}oolean
+  function {EXACT}$^5_{3,4}$, 2026.
+\newblock arXiv:2610.24518.
+
+\bibitem{YeYH24}
+Shaoliang Ye, Wei Yang, and Liusheng Huang.
+\newblock Characterization of exact two-query quantum algorithms.
+\newblock {\em Information and Computation}, 298:105166, 2024.
+\newblock \href {https://doi.org/10.1016/j.ic.2024.105166}
+  {\path{doi:10.1016/j.ic.2024.105166}}.
+
+\end{thebibliography}

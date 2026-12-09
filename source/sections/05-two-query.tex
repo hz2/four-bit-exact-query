@@ -1,0 +1,97 @@
+\section{Consequence: the functions with two queries}
+\label{sec:two-query}
+
+Ye, Yang and Huang~\cite{YeYH24} list $27$ nondegenerate functions $f_3, \dots, f_{29}$ up to NPN
+equivalence (their Table~2): one on two variables, nine on three, twelve on four, four on five
+and one on six. Their main theorems state that these are all the nondegenerate functions with
+$\QE = 2$, assuming the numerical four-bit table. In their notation, $F_n$ is a set of
+representatives of the nondegenerate $n$-bit classes with $\QE = 2$. The assumption is their
+Eq.~(6), $F_4 = \{f_{13}, \dots, f_{24}\}$. Their proofs use it in both directions:
+\begin{itemize}
+  \item $\QE(f_k) = 2$ for $13 \le k \le 24$. This is needed for the count of $27$, and their
+    structural Theorem~4 builds the five-bit candidates from $F_4$.
+  \item Every other nondegenerate four-bit function has $\QE \ge 3$. In the proofs of their
+    Theorems~5 and~6, a candidate is excluded by finding a subfunction $p$ outside the classes of
+    $F_4$, and then $\QE \ge \QE(p) \ge 3$.
+\end{itemize}
+The second direction is the one a numerical solver cannot supply. It needs $\QE \ge 3$ for each of
+the other $196$ nondegenerate classes. Here those bounds come from the $\AND$ bound and from the
+sum-of-squares and dual certificates.
+
+\begin{theorem}
+\label{thm:yyh}
+Up to NPN equivalence, the nondegenerate Boolean functions with $\QE = 2$ are exactly the $27$
+functions $f_3, \dots, f_{29}$ of~\cite[Table~2]{YeYH24}. In particular every Boolean function with
+$\QE \le 2$ depends on at most six variables, since those with $\QE \le 1$ depend on at most two
+variables~\cite{ChenYL20}.
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:main}, of the $\NNondegFour$ nondegenerate four-bit classes, exactly
+$\NNondegFourTwo$ have $\QE = 2$, $\NNondegFourThree$ have $\QE = 3$ and one has $\QE = 4$. A direct
+comparison of NPN classes shows that the $\NNondegFourTwo$ classes with $\QE = 2$ are those of
+$f_{13}, \dots, f_{24}$. This is Eq.~(6) of~\cite{YeYH24} in both directions. Their Eqs.~(4)
+and~(5) for two and three variables follow from the same table, since a function of fewer
+variables is a four-bit function that ignores some inputs. So the hypothesis of their Theorems~5,
+6 and~7 holds, and they give the list for five, six and at least seven variables. For
+$f_{25}, \dots, f_{29}$, each $\SEL$ applied to variables and two-bit parities, a depth-$2$ parity
+decision tree (Proposition~\ref{prop:tree}) and degree $3$ or $4$ (Theorem~\ref{thm:degree}) give
+$\QE = 2$ directly.
+\end{proof}
+
+The bound of six variables was proved analytically by Li~\cite{Li26}, without any numerical
+premise. Theorem~\ref{thm:yyh} gives the full list.
+
+\paragraph{A check of the five- and six-bit cases by computation.} The case analysis in the proofs
+of Theorems~5 and~6 of~\cite{YeYH24} is long. We rederived both theorems by exhaustive search,
+starting from their Theorem~4, which is analytic: if $h$ is nondegenerate on $n \ge 4$ variables
+and $\QE(h) = 2$, then up to equivalence $h = \SEL(x_n, g_0, g_1)$, where $g_0 \in F_{n-1}$ and
+$\QE(g_1) \le 2$. Here $\SEL(a, b, c)$ is $b$ if $a = 0$ and $c$ otherwise. We enumerate every pair:
+$g_0$ over the representatives, and $g_1$ over every truth table with $\QE \le 2$, not only over
+class representatives. We keep $h$ only if it passes the following exact necessary conditions:
+it is nondegenerate, $\deg(h) \le 4$ (Theorem~\ref{thm:degree}), and every restriction
+$h|_{x_i = b}$ and every substitution $x_j := x_i \oplus c$ has $\QE \le 2$. Restrictions cannot
+increase $\QE$, and neither can substitutions~\cite[Lemma~2]{YeYH24}. Every $\QE$ value used
+in these lookups is proven. For $n = 5$ the restrictions and substitutions have four variables,
+and Theorem~\ref{thm:main} applies. For $n = 6$ they have five, and the $n = 5$ result applies: the
+five-bit functions with $\QE \le 2$ are the degenerate ones, covered by
+Theorem~\ref{thm:main}, and the classes of $f_{25}, \dots, f_{28}$.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{l rr}
+\toprule
+& $n = 5$ & $n = 6$ \\
+\midrule
+choices of $g_0$ & $12$ & $4$ \\
+truth tables $g_1$ with $\QE \le 2$ & $\NFiveGOne$ & $\NSixGOne$ \\
+candidates $h$ & $\NFiveCand$ & $\NSixCand$ \\
+after the necessary conditions & $\NFiveSurv$ & $\NSixSurv$ \\
+NPN classes remaining & $\NFiveClasses$ & $\NSixClasses$ \\
+\bottomrule
+\end{tabular}
+\caption{Exhaustive check of Theorems~5 and~6 of~\cite{YeYH24}.}
+\label{tab:yyh}
+\end{table}
+
+The $\NFiveClasses$ classes remaining at five bits are exactly those of $f_{25}, \dots, f_{28}$,
+and the single class at six bits is that of $f_{29}$ (Table~\ref{tab:yyh}). No candidate needed a
+new lower-bound certificate. The one finite step in their Lemma~6, for seven variables, also
+checks: the function
+$\SEL(x_1 \oplus x_2 \oplus x_7,\, x_3 \oplus x_4 \oplus x_7,\, x_5 \oplus x_6 \oplus x_7)$ with
+$x_1 = 0$ is nondegenerate and not equivalent to $f_{29}$. We also recomputed their Tables~1--4
+(the expressions, degrees and maximal monomials of the $27$ functions, each checked to be
+nondegenerate, and the $68$ subfunction types in Tables~3 and~4) and their
+Facts~2--6. All agree, with two remarks.
+
+\begin{remark}
+\label{rem:yyh}
+(1) The text of~\cite{YeYH24} says that there are $206$ classes of nondegenerate four-bit
+functions. The count is $\NNondegFour$: there are $\NClasses$ four-bit classes, and $14$ of them
+depend on at most three variables. The number is not used in any proof.
+(2) Their Fact~4 states that for distinct $f, g \in F_4$ some restriction $f|_{x_i=0}$ is not
+equivalent to any subfunction of $g$, or the reverse. This holds when ``subfunction'' means a
+restriction that fixes one variable, which is how the proof of their Lemma~3 applies it. If
+subfunctions of every size are allowed, compared with dummy variables added, it fails for the pair
+$(f_{15}, f_{16})$. The proof is unaffected.
+\end{remark}

@@ -1,0 +1,111 @@
+\section{Preliminaries}
+\label{sec:prelim}
+
+\paragraph{Boolean functions.} We write $[n] = \{1, \dots, n\}$ and $x = (x_1, \dots, x_n) \in
+\{0,1\}^n$. A function $f\colon\{0,1\}^n\to\{0,1\}$ is stored as a truth table: the integer
+$\sum_x f(x)\, 2^{\iota(x)}$ with $\iota(x) = \sum_{i} x_i 2^{i-1}$, written in hexadecimal. For
+example, \texttt{8000} is $\AND$ of four bits and \texttt{6996} is their parity. Every $f$ has a
+unique multilinear representation $f(x) = \sum_{S \subseteq [n]} c_S \prod_{i\in S} x_i$ with real
+$c_S$. Its degree is $\deg(f) = \max\{|S| : c_S \ne 0\}$, with $\deg(f) = 0$ for constant $f$. For $S \subseteq [n]$ the Fourier
+character is $\chi_S(x) = (-1)^{\sum_{i \in S} x_i}$. The characters with $|S| \le t$ span the
+same space of functions on the cube as the monomials of degree at most $t$. $D(f)$ is the
+deterministic decision tree complexity. A restriction of $f$ fixes some variables to constants;
+$f|_{x_i=b}$ fixes one. The function $f$ is nondegenerate if it depends on all of its variables.
+
+Two functions are \emph{NPN equivalent} if one is obtained from the other by permuting the
+input variables, negating some inputs, and possibly negating the output. All quantities we study
+are invariant under this equivalence. For $\QE$: permuting inputs relabels query indices;
+negating input $i$ multiplies the oracle's phase on $\ket{i}$ by the fixed sign $-1$, which a
+unitary independent of $x$ can apply after each query; negating the output relabels the
+measurement. There are $2, 4, 14$ and $\NClasses$ classes on $1, 2, 3$ and
+$4$ variables (OEIS A000370~\cite{OEISA000370}). We name a class by its least truth table and
+number the four-bit classes $0, \dots, 221$ in increasing order of that table.
+
+\paragraph{Queries.} An algorithm accesses $x$ through the phase oracle
+$O_x\ket{i}\ket{w} = (-1)^{x_i}\ket{i}\ket{w}$ for $i \in \{0, 1, \dots, n\}$, where $x_0 = 0$
+gives an idle query. A $T$-query algorithm applies $U_T O_x U_{T-1} \cdots O_x U_0$ to a fixed
+initial state, with unitaries $U_t$ independent of $x$, and measures an output register. It is
+\emph{exact} for $f$ if it outputs $f(x)$ with probability one for every $x$. $\QE(f)$ is the least
+$T$ for which an exact $T$-query algorithm exists. The bit-flip oracle
+$\ket{i}\ket{b} \mapsto \ket{i}\ket{b \oplus x_i}$ gives the same complexity. Restricting $f$
+never increases $\QE$, since an algorithm for $f$ can answer queries to fixed variables itself.
+Clearly $\QE(f) \le D(f)$.
+
+\paragraph{The polynomial method.} We use three results of Beals, Buhrman, Cleve, Mosca and de
+Wolf; theorem numbers refer to arXiv:quant-ph/9802049.
+
+\begin{lemma}[{\cite[Lemma~4.1]{BealsBCMW01}}]
+\label{lem:poly}
+After $T$ queries, each amplitude of the state is a complex multilinear polynomial in $x$ of
+degree at most $T$.
+\end{lemma}
+
+\begin{theorem}[{\cite[Theorem~4.3]{BealsBCMW01}}]
+\label{thm:degree}
+$\QE(f) \ge \ceil{\deg(f)/2}$, since $\QE(f)$ is an integer.
+\end{theorem}
+
+\begin{theorem}[{\cite[Proposition~6.1]{BealsBCMW01}}]
+\label{thm:or}
+$\QE(\OR_k) = k$, and so $\QE(\AND_k) = k$.
+\end{theorem}
+
+(Beals et al.\ prove the zero-error statement $Q_0(\OR_k) = k$, which implies the exact one.)
+Combining Theorem~\ref{thm:or} with monotonicity under restriction gives the \emph{$\AND$ bound}:
+if some restriction of $f$ to $k$ free variables has exactly one $1$ or exactly one $0$ in its truth
+table, then $\QE(f) \ge k$.
+
+\paragraph{The semidefinite program.} Write $J$ for the all-ones $2^n \times 2^n$ matrix, $\circ$
+for the entrywise product and $\ip{A}{B} = \sum_{x,y} A_{xy} B_{xy}$. For $i \in \{0, \dots, n\}$
+let $S_i$ be the rank-one matrix $(S_i)_{xy} = (-1)^{x_i + y_i}$, so $S_0 = J$. Since
+$S_i = s_i s_i^{\top}$ with $(s_i)_x = (-1)^{x_i}$, we have $S_i \circ M = \mathrm{diag}(s_i)\, M\,
+\mathrm{diag}(s_i)$. In particular $S_i \circ M$ is positive semidefinite when $M$ is.
+
+\begin{definition}[zero-error program $P(f,T)$]
+\label{def:bss}
+Find real symmetric positive semidefinite $2^n \times 2^n$ matrices $M^{(t)}_i$, for
+$0 \le t < T$ and $0 \le i \le n$, where $T \ge 1$, such that
+\begin{align}
+  \sum_{i=0}^n M^{(0)}_i &= J, \label{eq:c1}\\
+  \sum_{i=0}^n M^{(t)}_i &= \sum_{i=0}^n S_i \circ M^{(t-1)}_i \qquad (1 \le t < T), \label{eq:c2}\\
+  F_{xy} &= 0 \quad \text{whenever } f(x) \ne f(y), \quad \text{where }
+  F = \sum_{i=0}^n S_i \circ M^{(T-1)}_i. \label{eq:c3}
+\end{align}
+\end{definition}
+
+The matrices are Gram matrices: $M^{(t)}_i[x,y]$ is the inner product of the parts of the states
+on inputs $x$ and $y$ that sit on query index $i$ just before query $t+1$.
+
+\begin{theorem}[Barnum, Saks and Szegedy~\cite{BarnumSS03}; {\cite[Theorem~4]{MontanaroJM15}}]
+\label{thm:bss}
+For $T \ge 1$, an exact $T$-query algorithm for $f$ exists if and only if $P(f,T)$ is feasible.
+\end{theorem}
+
+Montanaro et al.\ state the program with error parameter $\epsilon$ and two further positive
+semidefinite matrices $\Gamma_0, \Gamma_1$ with $\Gamma_0 + \Gamma_1 = F$ and
+$F_z \circ \Gamma_z \ge (1-\epsilon) F_z$ entrywise, where $F_z$ is the diagonal indicator of
+$f^{-1}(z)$~\cite[Definition~1]{MontanaroJM15}. They write ``real symmetric'' matrices; positive
+semidefiniteness of the $M^{(t)}_i$ and $\Gamma_z$ is part of the program of Barnum, Saks and
+Szegedy. Complex Hermitian solutions reduce to real ones, because every constraint has real
+coefficients and the real part of a Hermitian positive semidefinite matrix is positive
+semidefinite. The following lemma shows that, for $\epsilon = 0$, condition~\eqref{eq:c3}
+replaces $\Gamma_0, \Gamma_1$.
+
+\begin{lemma}
+\label{lem:c3}
+Let $M^{(t)}_i \psd$ satisfy~\eqref{eq:c1} and~\eqref{eq:c2}. Then positive semidefinite
+$\Gamma_0, \Gamma_1$ with $\Gamma_0 + \Gamma_1 = F$ and $F_z \circ \Gamma_z \ge F_z$ exist if and only
+if~\eqref{eq:c3} holds.
+\end{lemma}
+
+\begin{proof}
+Since $(S_i)_{xx} = 1$, conditions \eqref{eq:c1} and \eqref{eq:c2} give
+$\sum_i M^{(t)}_i[x,x] = 1$ for every $t$ and $x$, and hence $F_{xx} = 1$. Suppose the $\Gamma_z$
+exist. Then $\Gamma_z[x,x] \ge 1$ when $f(x) = z$, the diagonal of a positive semidefinite matrix is
+nonnegative, and $\Gamma_0[x,x] + \Gamma_1[x,x] = 1$. So $\Gamma_z[x,x] = 0$ when $f(x) \ne z$. A
+positive semidefinite matrix with a zero diagonal entry has a zero row and column there, so
+$\Gamma_z$ is supported on $f^{-1}(z) \times f^{-1}(z)$. Hence $F_{xy} = 0$ when $f(x) \ne f(y)$.
+Conversely, $F$ is positive semidefinite as a sum of matrices $S_i \circ M$. If $F$ vanishes on
+pairs with different values, it is block diagonal with positive semidefinite blocks. Taking
+$\Gamma_z$ to be the block on $f^{-1}(z)$ gives $\Gamma_z[x,x] = 1$ for $f(x) = z$.
+\end{proof}
