@@ -2,7 +2,7 @@
 
 Jason Devers
 
-DOI: [10.5281/zenodo.25015833](https://doi.org/10.5281/zenodo.25015833) (all versions; v1.0.1 is [10.5281/zenodo.25015834](https://doi.org/10.5281/zenodo.25015834))
+DOI: [10.5281/zenodo.25015833](https://doi.org/10.5281/zenodo.25015833) (all versions; v1.1.0 is [10.5281/zenodo.25080917](https://doi.org/10.5281/zenodo.25080917))
 
 v1.1.0 adds a certified uniform random sample of 120 five-bit functions (Section 6.1).
 
