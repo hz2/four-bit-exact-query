@@ -1,0 +1,120 @@
+{"table": "0118b16f", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 81.7]], "orbit": 7680, "seconds": 82.22, "open": true}
+{"table": "0117e899", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 92.3]], "orbit": 3840, "seconds": 92.75, "open": true}
+{"table": "012fc1d8", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 88.8]], "orbit": 7680, "seconds": 89.42, "open": true}
+{"table": "016b985b", "d": 4, "degree": 4, "lower": 3, "upper": 4, "steps": [["stuck", 3, "none", 97.6]], "orbit": 7680, "seconds": 98.48, "open": true}
+{"table": "019af0dd", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 90.2]], "orbit": 7680, "seconds": 90.19, "open": true}
+{"table": "003fd6c6", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 92.2]], "orbit": 7680, "seconds": 92.24, "open": true}
+{"table": "067398a4", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 82.2]], "orbit": 7680, "seconds": 82.18, "open": true}
+{"table": "011ac5f6", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "bss_feasible_point", 112.5]], "orbit": 7680, "seconds": 112.47, "open": false}
+{"table": "013cc6c2", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 138.7]], "orbit": 7680, "seconds": 138.72, "open": true}
+{"table": "013f7e82", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 160.5]], "orbit": 3840, "seconds": 160.47, "open": false}
+{"table": "019eea9b", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 132.1]], "orbit": 7680, "seconds": 132.08, "open": true}
+{"table": "037dc7be", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 137.9]], "orbit": 7680, "seconds": 137.89, "open": true}
+{"table": "011b79a2", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 122.7]], "orbit": 7680, "seconds": 122.68, "open": true}
+{"table": "012f5bac", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 130.1]], "orbit": 7680, "seconds": 130.09, "open": true}
+{"table": "016b9c5f", "d": 4, "degree": 4, "lower": 3, "upper": 4, "steps": [["stuck", 3, "none", 117.9]], "orbit": 7680, "seconds": 117.88, "open": true}
+{"table": "01bced5a", "d": 4, "degree": 4, "lower": 3, "upper": 4, "steps": [["stuck", 3, "none", 119.5]], "orbit": 7680, "seconds": 119.51, "open": true}
+{"table": "017e9a5e", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 123.0]], "orbit": 7680, "seconds": 122.98, "open": true}
+{"table": "019bbe1c", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 118.0]], "orbit": 7680, "seconds": 117.96, "open": true}
+{"table": "00035de2", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 117.8]], "orbit": 7680, "seconds": 117.76, "open": true}
+{"table": "011e7bb9", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 117.8]], "orbit": 3840, "seconds": 117.81, "open": true}
+{"table": "036ed23d", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 113.0]], "orbit": 7680, "seconds": 112.99, "open": true}
+{"table": "013d6ac2", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 125.3]], "orbit": 3840, "seconds": 125.32, "open": true}
+{"table": "019ae08d", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 130.2]], "orbit": 7680, "seconds": 130.17, "open": true}
+{"table": "016bc6c9", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 119.7]], "orbit": 7680, "seconds": 119.66, "open": true}
+{"table": "016f9358", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 117.1]], "orbit": 7680, "seconds": 117.06, "open": true}
+{"table": "011929c6", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 142.2]], "orbit": 7680, "seconds": 142.17, "open": true}
+{"table": "001b7d5d", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 180.6]], "orbit": 7680, "seconds": 180.58, "open": true}
+{"table": "01beeb18", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 240.5]], "orbit": 7680, "seconds": 240.5, "open": false}
+{"table": "012d7767", "d": 4, "degree": 4, "lower": 3, "upper": 4, "steps": [["stuck", 3, "none", 133.8]], "orbit": 7680, "seconds": 133.84, "open": true}
+{"table": "067ab565", "d": 5, "degree": 4, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 3, "sos", 0.1], ["stuck", 3, "none", 120.1]], "orbit": 7680, "seconds": 120.24, "open": true}
+{"table": "001bef78", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 168.1]], "orbit": 7680, "seconds": 168.09, "open": false}
+{"table": "0359a7e5", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 3, "sos", 0.1], ["lower", 4, "bss_dual", 173.2]], "orbit": 7680, "seconds": 173.37, "open": false}
+{"table": "06b5b5c9", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 123.1]], "orbit": 3840, "seconds": 123.06, "open": true}
+{"table": "016abf81", "d": 5, "degree": 4, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 159.7]], "orbit": 3840, "seconds": 159.72, "open": true}
+{"table": "011ea3b8", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 117.5]], "orbit": 7680, "seconds": 117.54, "open": true}
+{"table": "019faf30", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 119.9]], "orbit": 7680, "seconds": 119.88, "open": true}
+{"table": "0118b0a6", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.4]], "orbit": 7680, "seconds": 0.38, "open": false}
+{"table": "011b914c", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 128.5]], "orbit": 7680, "seconds": 128.51, "open": true}
+{"table": "013c3dc9", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 159.3]], "orbit": 7680, "seconds": 159.35, "open": false}
+{"table": "035ebc81", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 165.4]], "orbit": 7680, "seconds": 165.38, "open": true}
+{"table": "036ad866", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 131.4]], "orbit": 7680, "seconds": 131.41, "open": true}
+{"table": "06799ae3", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 123.5]], "orbit": 7680, "seconds": 123.5, "open": true}
+{"table": "035bb41c", "d": 4, "degree": 4, "lower": 3, "upper": 4, "steps": [["lower", 3, "sos", 0.2], ["stuck", 3, "none", 124.0]], "orbit": 7680, "seconds": 124.21, "open": true}
+{"table": "036ed2d9", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 125.6]], "orbit": 7680, "seconds": 125.62, "open": true}
+{"table": "036cb472", "d": 5, "degree": 4, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 3, "sos", 0.2], ["stuck", 3, "none", 102.2]], "orbit": 7680, "seconds": 102.37, "open": true}
+{"table": "012cc17c", "d": 4, "degree": 4, "lower": 3, "upper": 4, "steps": [["stuck", 3, "none", 77.4]], "orbit": 7680, "seconds": 77.44, "open": true}
+{"table": "013e8ce8", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 68.0]], "orbit": 7680, "seconds": 68.0, "open": true}
+{"table": "013c8663", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 62.7]], "orbit": 7680, "seconds": 62.74, "open": true}
+{"table": "019acf72", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 59.3]], "orbit": 7680, "seconds": 59.3, "open": true}
+{"table": "018bf3e8", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 61.4]], "orbit": 7680, "seconds": 61.45, "open": true}
+{"table": "018bd677", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 62.0]], "orbit": 7680, "seconds": 62.0, "open": true}
+{"table": "013dd681", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 74.0]], "orbit": 3840, "seconds": 73.97, "open": true}
+{"table": "011be394", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 52.6]], "orbit": 7680, "seconds": 52.62, "open": true}
+{"table": "066bb5e4", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 67.2]], "orbit": 7680, "seconds": 67.23, "open": true}
+{"table": "011877ea", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 76.9]], "orbit": 7680, "seconds": 76.88, "open": true}
+{"table": "001b7b9e", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 76.2]], "orbit": 7680, "seconds": 76.19, "open": true}
+{"table": "011bf462", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 81.9]], "orbit": 7680, "seconds": 81.9, "open": true}
+{"table": "011b6cd2", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 75.0]], "orbit": 7680, "seconds": 75.04, "open": true}
+{"table": "03699ea8", "d": 5, "degree": 4, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 3, "sos", 0.1], ["stuck", 3, "none", 78.4]], "orbit": 7680, "seconds": 78.46, "open": true}
+{"table": "035bad18", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 62.7]], "orbit": 7680, "seconds": 62.71, "open": true}
+{"table": "013dcf8b", "d": 4, "degree": 4, "lower": 3, "upper": 4, "steps": [["stuck", 3, "none", 88.7]], "orbit": 7680, "seconds": 88.69, "open": true}
+{"table": "019a9bc4", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 89.8]], "orbit": 7680, "seconds": 89.85, "open": true}
+{"table": "01addb69", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 77.4]], "orbit": 7680, "seconds": 77.37, "open": true}
+{"table": "0359e8d9", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 130.0]], "orbit": 7680, "seconds": 130.01, "open": false}
+{"table": "0359f89a", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 77.2]], "orbit": 7680, "seconds": 77.16, "open": true}
+{"table": "001fbfd3", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 106.7]], "orbit": 7680, "seconds": 106.69, "open": true}
+{"table": "03569584", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 92.9]], "orbit": 7680, "seconds": 92.9, "open": false}
+{"table": "001fb64a", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 84.3]], "orbit": 7680, "seconds": 84.29, "open": true}
+{"table": "013c8df6", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 68.7]], "orbit": 7680, "seconds": 68.71, "open": true}
+{"table": "036cf995", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 70.0]], "orbit": 7680, "seconds": 69.98, "open": true}
+{"table": "01abad59", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 81.8]], "orbit": 7680, "seconds": 81.79, "open": true}
+{"table": "019ae49c", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 84.5]], "orbit": 7680, "seconds": 84.52, "open": true}
+{"table": "01bdbe69", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 84.7]], "orbit": 3840, "seconds": 84.67, "open": true}
+{"table": "0168ab1d", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 86.7]], "orbit": 7680, "seconds": 86.73, "open": true}
+{"table": "011b64d6", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 95.4]], "orbit": 7680, "seconds": 95.4, "open": true}
+{"table": "019bcbb9", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 92.8]], "orbit": 7680, "seconds": 92.85, "open": true}
+{"table": "013d5b63", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 80.6]], "orbit": 7680, "seconds": 80.63, "open": true}
+{"table": "06b1de36", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 91.1]], "orbit": 7680, "seconds": 91.12, "open": true}
+{"table": "012dfd9c", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 85.4]], "orbit": 7680, "seconds": 85.39, "open": true}
+{"table": "013fcd76", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 90.9]], "orbit": 7680, "seconds": 90.92, "open": true}
+{"table": "013de841", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 118.0]], "orbit": 3840, "seconds": 118.02, "open": false}
+{"table": "000188f9", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]], "orbit": 3840, "seconds": 0.0, "open": false}
+{"table": "013c5ee1", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 99.3]], "orbit": 7680, "seconds": 99.35, "open": true}
+{"table": "013eea9a", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 92.2]], "orbit": 7680, "seconds": 92.2, "open": true}
+{"table": "003daf82", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 101.8]], "orbit": 7680, "seconds": 101.79, "open": true}
+{"table": "01183cda", "d": 5, "degree": 4, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 157.5]], "orbit": 7680, "seconds": 157.48, "open": true}
+{"table": "019fbd09", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 90.4]], "orbit": 7680, "seconds": 90.37, "open": true}
+{"table": "001b5c2b", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 98.8]], "orbit": 7680, "seconds": 98.76, "open": true}
+{"table": "011a5adb", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 96.3]], "orbit": 7680, "seconds": 96.35, "open": true}
+{"table": "0358a46d", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 94.3]], "orbit": 7680, "seconds": 94.33, "open": true}
+{"table": "003fde16", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 86.8]], "orbit": 7680, "seconds": 86.8, "open": true}
+{"table": "012dcd25", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 93.6]], "orbit": 7680, "seconds": 93.59, "open": true}
+{"table": "0358e017", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 95.6]], "orbit": 7680, "seconds": 95.6, "open": true}
+{"table": "011e8ab3", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 105.6]], "orbit": 7680, "seconds": 105.61, "open": true}
+{"table": "0678b0c9", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 93.5]], "orbit": 7680, "seconds": 93.47, "open": true}
+{"table": "001b6d21", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 90.6]], "orbit": 7680, "seconds": 90.59, "open": true}
+{"table": "013edd28", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 91.8]], "orbit": 7680, "seconds": 91.82, "open": true}
+{"table": "001e9b06", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 107.0]], "orbit": 7680, "seconds": 107.04, "open": true}
+{"table": "011eb379", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 91.3]], "orbit": 7680, "seconds": 91.3, "open": true}
+{"table": "03599de0", "d": 5, "degree": 4, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 3, "sos", 0.1], ["stuck", 3, "none", 90.1]], "orbit": 7680, "seconds": 90.26, "open": true}
+{"table": "0017ac7f", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 106.1]], "orbit": 7680, "seconds": 106.07, "open": true}
+{"table": "00193f77", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 128.0]], "orbit": 7680, "seconds": 127.96, "open": false}
+{"table": "013cee59", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 96.1]], "orbit": 7680, "seconds": 96.08, "open": true}
+{"table": "019ae07e", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 104.1]], "orbit": 7680, "seconds": 104.12, "open": true}
+{"table": "001936ef", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 95.3]], "orbit": 7680, "seconds": 95.35, "open": true}
+{"table": "0016eb8c", "d": 5, "degree": 4, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 91.1]], "orbit": 7680, "seconds": 91.13, "open": true}
+{"table": "0358ad57", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 93.2]], "orbit": 7680, "seconds": 93.19, "open": true}
+{"table": "035ad8e3", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 92.5]], "orbit": 7680, "seconds": 92.51, "open": true}
+{"table": "033d9cd2", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 133.3]], "orbit": 7680, "seconds": 133.31, "open": false}
+{"table": "016a6d25", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 87.0]], "orbit": 7680, "seconds": 87.04, "open": true}
+{"table": "012c65bb", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 91.2]], "orbit": 7680, "seconds": 91.19, "open": true}
+{"table": "001b5c4a", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 123.6]], "orbit": 7680, "seconds": 123.63, "open": true}
+{"table": "001eb571", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 101.0]], "orbit": 7680, "seconds": 101.05, "open": true}
+{"table": "013d5f8b", "d": 4, "degree": 4, "lower": 3, "upper": 4, "steps": [["stuck", 3, "none", 87.5]], "orbit": 7680, "seconds": 87.5, "open": true}
+{"table": "019fbc61", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 87.8]], "orbit": 7680, "seconds": 87.77, "open": true}
+{"table": "001fb61f", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 90.8]], "orbit": 7680, "seconds": 90.85, "open": true}
+{"table": "006b7e2f", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 87.9]], "orbit": 7680, "seconds": 87.85, "open": true}
+{"table": "00186b56", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 94.6]], "orbit": 7680, "seconds": 94.64, "open": true}
+{"table": "0359799a", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 94.4]], "orbit": 7680, "seconds": 94.36, "open": true}
+{"table": "013dde4c", "d": 5, "degree": 5, "lower": 3, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["stuck", 3, "none", 98.2]], "orbit": 7680, "seconds": 98.24, "open": true}

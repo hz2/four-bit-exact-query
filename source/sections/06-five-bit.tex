@@ -62,3 +62,48 @@ least $6 \times 10^{-3}$. In every class the kernel directions round to rational
 denominators at most $39$, and one reduction step gives a face with a positive margin. Rounding and exact restoration as in
 Section~\ref{sec:face} then give a rational feasible point, and both checkers accept it. Each
 class took about $2.5$ minutes on one core. As before, the solver only proposes the point.
+
+\subsection{A uniform sample}
+\label{sec:uniform}
+
+The first $\NFiveSample$ classes are sparse, so we also drew $\NUniDraws$ functions uniformly at
+random from $\{0,1\}^{32}$ (seed $20261207$) and mapped each to the least truth table of its NPN
+class. A draw hits a class with probability proportional to its orbit size, so draws lie in large
+orbits: $\NUniGeneric$ have the largest possible orbit, $2^5 \cdot 5! \cdot 2 = 7680$, the other
+$\NUniHalf$ have orbit $3840$, and none has a smaller one. The draws fall in $\NUniDraws$ distinct
+classes. We ran the pipeline above and the same two checkers on them.
+
+\begin{theorem}
+\label{thm:uniform}
+For each of the $\NUniDraws$ sampled five-bit functions $\QE$ is determined: $\NUniThree$ have
+$\QE = 3$ and $\NUniFour$ have $\QE = 4$.
+\end{theorem}
+
+\begin{proof}
+Each interval is closed by analytic bounds and certificates of Section~\ref{sec:certificates}.
+The upper bound is a hybrid split (Proposition~\ref{prop:hybrid}, which rests on
+Theorem~\ref{thm:main}) or a rational feasible point. The lower bound is the degree or $\AND$
+bound, a sum-of-squares certificate or a dual certificate. In all, $\NUniCerts$ certificate files
+are included: $\NUniPoint$ feasible points, $\NUniHybrid$ hybrid splits, $\NUniSOS$
+sum-of-squares and $\NUniDual$ dual certificates. Some are superseded for the same draw, as when a
+feasible point at three queries replaces a hybrid split at four, and the theorem uses the
+strongest bound on each side. The first checker accepts every certificate file. The second
+accepts them too, recomputes the analytic bounds of every draw and confirms that each stored
+interval is closed, so it alone checks the analytic lower bounds. The commands are in
+\code{anc/README}.
+\end{proof}
+
+As an estimate, not a proof, the share of five-bit functions with $\QE = 4$ is $\NUniShareFour$,
+with $95\%$ Wilson interval $[\NUniShareLo, \NUniShareHi]$. Since no draw lies in an orbit below
+$3840$, this says nothing about sparse classes, which are often at $\QE = 4$ or more.
+
+The sample also shows how often the extended-precision step is needed. The first pass at double
+precision left $\NUniOpen$ of the $\NUniDraws$ intervals open at $[3,4]$, and all of them closed
+at $\QE = 3$ once $P(f,3)$ was solved at $100$ bits and rounded to an exact feasible point. The
+dual search had already failed on these draws, so this pass skipped it. The $\NUniClosedFirst$
+draws closed by the first pass were proved again by the same pipeline so that their certificates
+are kept. For some draws the settings above needed three changes: kernel denominators up to $256$
+instead of $39$, a margin threshold of $10^{-9}$ instead of $10^{-6}$, and up to $8$ reduction
+rounds, with the solution transferred exactly to rationals at $30$-digit rounding. Among the first
+$\NFiveSample$ classes the step was needed for $30$. Among the uniform draws it was needed for
+$\NUniOpen$ of $\NUniDraws$, so for a typical five-bit function it is the main path.

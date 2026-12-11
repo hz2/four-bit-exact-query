@@ -1,0 +1,13 @@
+{"table": "011ac5f6", "d": 4, "degree": 4, "lower": 3, "upper": 3, "steps": [["upper", 3, "bss_feasible_point", 194.3]], "orbit": 7680, "seconds": 194.68, "open": false}
+{"table": "013f7e82", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 44.8]], "orbit": 3840, "seconds": 44.78, "open": false}
+{"table": "01beeb18", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 226.1]], "orbit": 7680, "seconds": 226.09, "open": false}
+{"table": "001bef78", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 45.1]], "orbit": 7680, "seconds": 45.05, "open": false}
+{"table": "0359a7e5", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 3, "sos", 0.1], ["lower", 4, "bss_dual", 40.9]], "orbit": 7680, "seconds": 40.98, "open": false}
+{"table": "0118b0a6", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "sos", 0.2]], "orbit": 7680, "seconds": 0.18, "open": false}
+{"table": "013c3dc9", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 37.3]], "orbit": 7680, "seconds": 37.3, "open": false}
+{"table": "0359e8d9", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 194.6]], "orbit": 7680, "seconds": 194.58, "open": false}
+{"table": "03569584", "d": 5, "degree": 5, "lower": 3, "upper": 3, "steps": [["upper", 4, "hybrid", 0.0], ["upper", 3, "bss_feasible_point", 164.6]], "orbit": 7680, "seconds": 164.64, "open": false}
+{"table": "013de841", "d": 5, "degree": 4, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 37.3]], "orbit": 3840, "seconds": 37.32, "open": false}
+{"table": "000188f9", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0]], "orbit": 3840, "seconds": 0.0, "open": false}
+{"table": "00193f77", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 37.0]], "orbit": 7680, "seconds": 37.03, "open": false}
+{"table": "033d9cd2", "d": 5, "degree": 5, "lower": 4, "upper": 4, "steps": [["upper", 4, "hybrid", 0.0], ["lower", 4, "bss_dual", 39.6]], "orbit": 7680, "seconds": 39.62, "open": false}

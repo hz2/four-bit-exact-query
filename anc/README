@@ -9,6 +9,8 @@ Layout (same paths as in the source repository):
   research/query/exact/n4-*.json            parity decision trees (Proposition 3.3)
   research/query/bss_upper/n4-*.json        rational feasible points (Proposition 3.4)
   research/query/data/n5-prove-sample*      five-bit sample and its certificates (Section 6)
+  research/query/data/n5-uniform-*, n5-dualskip-subset*
+                                            uniform five-bit sample and its certificates (Section 6)
   research/query/data/yyh24-theorems.json   record of the check of Section 5
   research/query/data/mjm15-appendix-a1.csv the numerical table of Montanaro et al., Appendix A.1
   research/query/*.py                       the first checker and the search code
@@ -23,6 +25,12 @@ Commands, run from this directory:
                                             (four bits, then the five-bit sample)
   python3 -m research.query.verify          first checker, four bits (needs numpy)
   python3 -m research.query.verify research/query/data/n5-prove-sample-certificates
+  python3 checks/query_certificates.py --sample n5-dualskip-subset
+  python3 checks/query_certificates.py --sample n5-uniform-closed
+                                            second checker, the uniform sample (107 + 13 draws)
+  python3 -m research.query.verify research/query/data/n5-dualskip-subset-certificates
+  python3 -m research.query.verify research/query/data/n5-uniform-closed-certificates
+                                            first checker, the uniform sample
   python3 -m research.query.yyh24           Section 5: the premise, tables and facts
   python3 -m research.query.yyh24_theorems  Section 5: the exhaustive check (rewrites the record)
   python3 -m research.query.mjm15           comparison with Montanaro et al.
