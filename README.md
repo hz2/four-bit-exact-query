@@ -1,6 +1,6 @@
 # The exact quantum query complexity of every four-bit Boolean function, with exact certificates
 
-Jason Devers
+Jason Devers ([ORCID 0009-0004-0055-9020](https://orcid.org/0009-0004-0055-9020))
 
 DOI: [10.5281/zenodo.25015833](https://doi.org/10.5281/zenodo.25015833) (all versions; v1.1.0 is [10.5281/zenodo.25080917](https://doi.org/10.5281/zenodo.25080917))
 
